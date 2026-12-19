@@ -29,24 +29,29 @@ button:hover:not(:disabled) {
     color: lightblue;
 }
 
+
 .download-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     min-height: 44px;
-    padding: 11px 16px;
-    background: transparent;
+    padding: 0 5px;
+    background: gray;
     color: #c7d2fe;
-    border: 1px solid var(--accent);
     border-radius: 10px;
     font-size: 14px;
     font-weight: 700;
     transition:
         background 0.2s ease,
-        color 0.2s ease;
+        color 0.2s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
 .download-button:hover {
-    background: var(--accent);
     color: white;
+    background-color: lightcoral;
+
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px rgba(139, 92, 246, 0.35);
 }
