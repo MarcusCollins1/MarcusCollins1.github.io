@@ -28,3 +28,25 @@ button:hover:not(:disabled) {
     background-color: hotpink;
     color: lightblue;
 }
+
+.download-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 11px 16px;
+    background: transparent;
+    color: #c7d2fe;
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.download-button:hover {
+    background: var(--accent);
+    color: white;
+}
